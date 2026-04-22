@@ -1,0 +1,15 @@
+GPT 5.4
+
+#######################
+
+Actúa como un Product Owner senior con experiencia en metodologías ágiles. Has recibido un PRD respecto a un sistema de gestión de candidatos. Genera 5 user stories para este sistema considerando la estructura Como [tipo de usuario], quiero [acción/funcionalidad] para [beneficio/valor].
+
+
+########################
+
+En base a las user stories, crea el Backlog de producto. Considera en la priorización las tareas de recruiter en la publicación de vacantes, pruebas en línea y coordinación de entrevista
+
+######################
+
+
+Para la user story: "Como recruiter, quiero crear y publicar una vacante en múltiples canales desde un único flujo para reducir el tiempo operativo y ampliar el alcance de candidatos cualificados" genera los tickets de trabajo a nivel técnico que sean necesario utilizando el avance en el progreso
